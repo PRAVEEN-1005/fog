@@ -1,0 +1,4 @@
+Java JDK 1.8+
+iFogSim (v1.0)
+IntelliJ IDEA or Eclipse IDE
+Operating System: Windows
